@@ -148,7 +148,7 @@ h2 { margin-bottom: 0; font-family: var(--serif); font-size: clamp(46px, 5vw, 70
 .repository-list h3 a:hover, .repository-list h3 a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
 .repository-list h3 span { font-size: 16px; }
 .repository-list p { max-width: 65ch; margin: 0; color: var(--muted); }
-.repository-list .text-link { margin-top: 8px; }
+.repository-examples { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 8px; }
 
 .teaching-layout { display: grid; grid-template-columns: .85fr 1fr; gap: clamp(70px, 10vw, 150px); }
 .teaching-copy { max-width: 600px; color: var(--muted); font-size: 17px; }
