@@ -29,7 +29,7 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-const mobileNavigation = window.matchMedia('(max-width: 720px)');
+const mobileNavigation = window.matchMedia('(max-width: 840px)');
 mobileNavigation.addEventListener('change', (event) => {
   if (!event.matches) setMenuState(false);
 });
